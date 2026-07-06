@@ -1,0 +1,2 @@
+# Testthingy
+Test self-updater
